@@ -616,7 +616,7 @@ p { margin:0; }
 
 <button type="button" class="promo-float" id="promo-float" onclick="promoClick()">
   <span class="tag">10% OFF</span>
-  <span>Mín. 2 noches, reservando esta semana →</span>
+  <span>Mín. 7 noches, reservando esta semana →</span>
   <span class="close" onclick="closePromo(event)" aria-label="Cerrar">✕</span>
 </button>
 
@@ -672,7 +672,7 @@ const SEASONS = [
   { start: "2027-02-06", end: "2027-02-08", rate: 250000, flat: true, label: "Carnaval" },
   { start: "2027-03-25", end: "2027-03-27", rate: 200000, flat: true, label: "Semana Santa" },
   { start: "2026-12-31", end: "2027-01-31", rate: 250000, flat: true, label: "Temporada alta (Enero)" },
-  { start: "2027-02-01", end: "2027-02-28", rate: 180000, flat: true, label: "Temporada alta (Febrero)" },
+  { start: "2027-02-01", end: "2027-02-28", rate: 199000, flat: true, label: "Temporada alta (Febrero)" },
   { start: "2027-03-01", end: "2027-03-31", rate: 150000, flat: true, label: "Marzo" },
   { start: "2026-12-21", end: "2026-12-30", rate: 200000, flat: false, label: "Diciembre (21-30)" },
   { start: "2026-12-04", end: "2026-12-07", rate: 180000, flat: false, label: "Fin de semana largo (Diciembre)" },
@@ -747,7 +747,7 @@ const RULES = [
 ];
 
 function promoClick() {
-  const text = encodeURIComponent("Hola! Vi el descuento del 10% en la web por reservar esta semana (mínimo 2 noches). ¿Está disponible? Quiero consultar 🙌");
+  const text = encodeURIComponent("Hola! Vi el descuento del 10% en la web por reservar esta semana (mínimo 7 noches). ¿Está disponible? Quiero consultar 🙌");
   window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${text}`, "_blank");
 }
 function closePromo(e) {
